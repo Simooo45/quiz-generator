@@ -9,6 +9,7 @@
   "plugins": [
     {
       "name": "quiz-generator",
+      "version": "1.0.0",
       "source": "./",
       "description": "Write MCQs with distractors that require real subject knowledge to eliminate, not tone, length, or absurdity."
     }
